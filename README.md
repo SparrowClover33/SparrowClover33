@@ -9,8 +9,6 @@ Hiya, you can call me Soda or Clover!
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2CBAF7&width=435&lines=%22The+boy%2C+the+boy's+in+love...%22" alt="Typing SVG" /></a>
 
 
-𝐒𝐢𝐧𝐜𝐞 𝐈'𝐦 𝐧𝐨𝐭 𝐠𝐨𝐨𝐝 𝐚𝐭 𝐦𝐚𝐤𝐢𝐧𝐠 𝐂𝐚𝐫𝐫𝐝 𝐨𝐫 𝐨𝐭𝐡𝐞𝐫 𝐰𝐞𝐛𝐬𝐢𝐭𝐞𝐬 𝐈 𝐝𝐞𝐜𝐢𝐝𝐞𝐝 𝐭𝐨 𝐦𝐚𝐤𝐞 𝐬𝐨𝐦𝐞 𝐬𝐭𝐮𝐟𝐟 𝐚𝐛𝐭 𝐦𝐞 𝐡𝐞𝐫𝐞! ![tumblr_16c879c06c5986e4fd952400599aff07_50d3cffa_75](https://github.com/user-attachments/assets/d2247201-2012-4991-855d-e2c598a88562) 
-
 .
                                      **Small beware before you interact with me:**
 
@@ -34,7 +32,7 @@ Hiya, you can call me Soda or Clover!
 - People copying my skins
 - Horndogs,Genital,NSFW in general ponies & people who tries to have pony sex (idc if it's for jokes, you're getting blocked or hidden)
 - MINORS(+ minors in 18+ server '-') I often hang out anyways in 18+, but just please then keep interactions to minimum after I compliment you or something before adding me on PT or somewhere else
-- Strade kins or whatever people who relate to him, like...who could be relating to that weirdo bruhh
+- Strade kins or whatever people who relate to him, like...who normal could be relating to that weirdo bruhh
 
 𝐒𝐭𝐮𝐟𝐟 𝐈'𝐦 𝐢𝐧𝐭𝐨 𝐬𝐨 𝐟𝐚𝐫:
 
