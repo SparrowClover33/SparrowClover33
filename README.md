@@ -25,7 +25,6 @@ Hiya, you can call me Soda or Clover!
 
 ![tumblr_da08077939a1d3b803d2d44b93e0ac63_7bbcff3b_75](https://github.com/user-attachments/assets/d22f9dce-9324-4e8b-9ff1-2d8dbcae6461) 𝐃 𝐍 𝐈: ![tumblr_f768a9798216e7242c4a6dc45c419258_67afbb3c_75](https://github.com/user-attachments/assets/dec2107c-e1fc-4ec9-ab13-f4add4a787b5)
 
-- Alex's Playhouse fans
 - TCOAAL fans
 - General people like: homophobes, proshippers, racists basic criteria etc. Also PLS DON'T ASK ABT POLITICS thanks!
 - People who are rude in general
@@ -37,19 +36,20 @@ Hiya, you can call me Soda or Clover!
 𝐒𝐭𝐮𝐟𝐟 𝐈'𝐦 𝐢𝐧𝐭𝐨 𝐬𝐨 𝐟𝐚𝐫:
 
 - Calling All Villains
+- Spooky Month
 - Monkey Wrench
 - Madoka Magica
 - Animal Crossing
 - Ena (Season 1 and 2 obv!)
-- There's few more, so ask! I don't bite haha!
+- There's few more, so ask! I don't bite (I think)
   
 
 
 
-I'm not giving Discord so far to randoms, hope you understand. Ask for it if you're my friend.
+I'm not giving Discord so far to randoms, hope you understand.
 I don't have ata or since I am bad person and I don't want much randoms to interact with me anonymously or anything.
 
-I think that's all, BAII!!
+I think that's all, 👋!!
 (small pictures from trips below)
 
 ![tumblr_3f9c83bd7615bf759a0209847fe547cf_599b8103_500](https://github.com/user-attachments/assets/fc3a5921-98f0-4c3c-b04a-8fb2d4e07927)
