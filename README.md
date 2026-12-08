@@ -30,7 +30,7 @@ Hiya, you can call me Soda or Clover!
 - People who are rude in general
 - People copying my skins
 - Horndogs,Genital,NSFW in general ponies & people who tries to have pony sex (idc if it's for jokes, you're getting blocked or hidden)
-- Also gonna hide if you keep abusing me about "WHY ARE YOU SITTING IN SAFE SERVER??!!" when I'm doing literally nothing wrong.
+- Minors in 18+ server (in general IWEC, but if we just talk and do some shits and giggles you good) Also gonna hide if you keep abusing me about "WHY ARE YOU SITTING IN SAFE SERVER??!!" when I'm doing literally nothing wrong.
 - Strade kins or whatever people who relate to him, like...who normal could be relating to that weirdo bruhh
 
 𝐒𝐭𝐮𝐟𝐟 𝐈'𝐦 𝐢𝐧𝐭𝐨 𝐬𝐨 𝐟𝐚𝐫:
