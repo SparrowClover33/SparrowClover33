@@ -22,6 +22,8 @@ Hiya, you can call me Soda or Clover!
 
 - I tend to avoid groups so if I suddenly leave, you know probably why. I just don't like it.
 
+- If something bothers you just please tell me, not talk behind my back. I also have tendency to blame myself alot even if it's not my fault or it's something confusing.
+
 
 ![tumblr_da08077939a1d3b803d2d44b93e0ac63_7bbcff3b_75](https://github.com/user-attachments/assets/d22f9dce-9324-4e8b-9ff1-2d8dbcae6461) 𝐃 𝐍 𝐈: ![tumblr_f768a9798216e7242c4a6dc45c419258_67afbb3c_75](https://github.com/user-attachments/assets/dec2107c-e1fc-4ec9-ab13-f4add4a787b5)
 
