@@ -47,7 +47,7 @@ Hiya, you can call me Soda or Clover!
 
 
 I'm not giving Discord so far to randoms, hope you understand.
-I don't have ata or since I am bad person and I don't want much randoms to interact with me anonymously or anything.
+I don't have ata since I am bad person and I don't want much randoms to interact with me anonymously or anything.
 
 I think that's all, 👋!!
 (small pictures from trips below)
